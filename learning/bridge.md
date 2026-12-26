@@ -1,10 +1,10 @@
 # From one Bell test to a chain of observers
 
-Use John Preskill's [Ph219/CS219 lecture notes](https://www.preskill.caltech.edu/ph219/) as a single route into the [thirty questions](milestones.md). The three extracts below cover what Alice can see, what Bob can change and how to score their answers. The dates follow the title pages of the linked PDFs.
+Use John Preskill's [Ph219/CS219 lecture notes](https://www.preskill.caltech.edu/ph219/) as a single route into the [thirty questions](milestones.md). The three readings below cover what Alice can see, what Bob can change and how to score their answers. The dates follow the title pages of the linked PDFs.
 
 ## States and ensembles
 
-[Chapter 2, July 2015](https://www.preskill.caltech.edu/ph219/chap2_15.pdf#page=16) develops reduced states and Bloch vectors in ``2.3–2.4. Read ``2.5.2 and [2.5.5](https://www.preskill.caltech.edu/ph219/chap2_15.pdf#page=34) for remote preparation and the Hughston–Jozsa–Wootters theorem. Section 2.6 connects overlap to distinguishability.
+[Chapter 2, July 2015](https://www.preskill.caltech.edu/ph219/chap2_15.pdf#page=16) develops reduced states and Bloch vectors in §§2.3–2.4. Read §§2.5.2 and [2.5.5](https://www.preskill.caltech.edu/ph219/chap2_15.pdf#page=34) for remote preparation and the Hughston–Jozsa–Wootters theorem. Section 2.6 connects overlap to distinguishability.
 
 **Try the first split.** In the notes a mixed density operator can have many ensemble descriptions. In [the trit protocol](../science/trit.md#the-schedule-and-its-feasibility), write the coordinates in the order $`(X,Z)`$ and put $`s=1/\sqrt2`$. Give Alice a conditional vector $`(s,0)`$ with weight one half and either $`(-s,s)`$ or $`(-s,-s)`$ with weight one quarter each. Their weighted sum is the origin. Alice therefore sees the same maximally mixed state before and after Bob splits the ensemble. Bob learns which branch occurred.
 
@@ -12,7 +12,7 @@ The two negative-first-coordinate vectors have unit length. Each such branch lea
 
 ## Measurements and channels
 
-[Chapter 3, October 2018](https://www.preskill.caltech.edu/ph219/chap3_15.pdf#page=8), ``3.1.2, 3.2.1 and [3.2.4](https://www.preskill.caltech.edu/ph219/chap3_15.pdf#page=16), separates an outcome from the channel after forgetting it. Section 3.3.1 gives the state–channel correspondence. Section 3.4.2 supplies the dephasing example.
+[Chapter 3, October 2018](https://www.preskill.caltech.edu/ph219/chap3_15.pdf#page=8), §§3.1.2, 3.2.1 and [3.2.4](https://www.preskill.caltech.edu/ph219/chap3_15.pdf#page=16), separates an outcome from the channel after forgetting it. Section 3.3.1 gives the state–channel correspondence. Section 3.4.2 supplies the dephasing example.
 
 In the notes the Kraus index $`a`$ labels the outcome and $`\mu`$ labels alternatives with the same outcome. Here the observer also receives a setting $`y`$. For this setting the probability law sees the effect $`\sum_\mu L_{a\mu}^\dagger L_{a\mu}`$. The next observer receives the state after summing over both indices, then averaging the two settings.
 
@@ -20,7 +20,7 @@ In the notes the Kraus index $`a`$ labels the outcome and $`\mu`$ labels alterna
 
 ## The Bell test
 
-[Chapter 4, November 2, 2001](https://www.preskill.caltech.edu/ph229/notes/chap4_01.pdf#page=17), ``4.3.1–4.3.2, introduces the CHSH combination and its maximal violation. The notes' two Alice directions become $`A_0,A_1`$ and the two Bob directions become the current observer's choices. The notes use a singlet example. Here the Bell state is $`|\Phi^+\rangle`$, with matched real axes positively correlated. Local sign and axis conventions matter in individual terms.
+[Chapter 4, November 2, 2001](https://www.preskill.caltech.edu/ph229/notes/chap4_01.pdf#page=17), §§4.3.1–4.3.2, introduces the CHSH combination and its maximal violation. The notes' two Alice directions become $`A_0,A_1`$ and the two Bob directions become the current observer's choices. The notes use a singlet example. Here the Bell state is $`|\Phi^+\rangle`$, with matched real axes positively correlated. Local sign and axis conventions matter in individual terms.
 
 **Try one link.** For $`A_0=(Z+X)/\sqrt2`$ and $`A_1=(Z-X)/\sqrt2`$, the sum selects $`Z`$ and the difference selects $`X`$. A fresh partner measuring $`Z,X`$ obtains $`2\sqrt2`$. Pass on the qubit after these sharp measurements with equal setting probabilities. Each direction keeps half its initial correlation. An identical next observer gets $`\sqrt2`$, below the local bound. A strong first test has exhausted too much of the useful signal.
 
