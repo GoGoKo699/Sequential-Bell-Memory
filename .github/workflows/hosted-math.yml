@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'f1f917eb2ea4715dfeaf9bcc71bf3c1993b752b2'
+      CAPTURE_REVISION: 'd9af3690f986574e96bd7785aaf3513d8b5ff899'
       PROOF_PAGE: 'science/qubit-only.md'
     steps:
       - name: Check out validation helper source
