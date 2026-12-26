@@ -52,7 +52,7 @@ The next observer receives the average over both settings. With $`M=(M_0+M_1)/2`
 
 ```math
 1-|Mw|^2\ge\tfrac12\sum_{y=0}^1
- |b_y\times w|^2. \tag{1}
+ |b_y\times w|^2. \quad\text{(1)}
 ```
 
 In particular all these matrices are contractions.
@@ -65,7 +65,7 @@ The real $`3\times2`$ map $`T_j`$ takes the initial orthonormal pair $`z,x`$ thr
 
 ```math
 S_j/2=c\,b_0\cdot Tz+s\,b_1\cdot Tx.
-\tag{2}
+\quad\text{(2)}
 ```
 
 Alice’s noncommuting projective qubit observables are traceless. On the Bell pair their transposes enter the preceding channels as traceless operators, so channel translations drop out. The outputs are still traceless, so the measurement biases drop out too.
@@ -92,7 +92,7 @@ Complete it to an orthonormal basis of the plane. The area of the parallelogram 
 
 ```math
 \ell_j\le\sqrt2\,\rho^{j-1}\le1/250,
-\tag{3}
+\quad\text{(3)}
 ```
 
 for $`j\ge39`$, where $`1.415(0.854)^{38}\lt1/250`$ suffices.
@@ -125,7 +125,7 @@ For $`j\ge39`$ we have $`p>2/5`$ and (3), so $`p^4/(128\ell^2)>1`$. We have prov
 ```math
 e\ge4s^2\quad\Longrightarrow\quad
 \frac{e'}{s^2}\ge\left(\frac e{s^2}\right)^2.
-\tag{4}
+\quad\text{(4)}
 ```
 
 The hypothesis matters. When $`\sqrt e`$ is close to $`s`$, the parallel components alone can come arbitrarily close to one.
@@ -148,7 +148,7 @@ q^2&=\max_y(1-m_y^2).
 Here $`q\ge0`$. The quantity $`t`$ measures how strongly Bob probes transverse directions. The quantity $`q`$ bounds what can survive there. Indeed $`|b_y\times g|\ge m_y`$ for each setting. The single-setting bound gives $`|M_yg|\le q`$, so testing the old short direction in the minimum defining $`\ell'`$ gives
 
 ```math
-\ell'\le |T'v|\le\ell q. \tag{5}
+\ell'\le |T'v|\le\ell q. \quad\text{(5)}
 ```
 
 **Loss allowing for rotation.** Let $`D=I-M^\top M`$, so $`0\le D\le I`$. Equation (1) gives $`f^\top Df\ge t^2/2`$. To bound the new long axis, take *any* unit input $`\xi=A u+B v`$. Then
@@ -167,7 +167,7 @@ For the first inequality use $`\|X+Y\|^2\ge\|X\|^2/2-\|Y\|^2`$. For the last, $`
 
 ```math
 d'\ge d+t^2/8.
-\tag{6}
+\quad\text{(6)}
 ```
 
 Since $`d'\le e'\le4s^2`$, this implies $`r\le\sqrt{32}`$ even if the new maximizing direction changes.
@@ -197,7 +197,7 @@ In particular $`r>0`$, and by (5),
 \begin{aligned}
 d&\le8s^2\ell r,\\
 (\ell')^2&\le40\ell^3 r.
-\end{aligned}\tag{7}
+\end{aligned}\quad\text{(7)}
 ```
 
 **Four steps suffice.** Suppose $`K\ge43`$ and $`e_{43}\le4s^2`$. By monotonicity, steps 39 through 42 all satisfy the hypotheses just used. Between any two consecutive such steps, (6) at the first and (7) at the second imply
@@ -206,7 +206,7 @@ d&\le8s^2\ell r,\\
 \begin{aligned}
 s^2r^2/8&\le d'\le8s^2\ell'r',\\
 r'&\ge\frac{r^2}{64\ell'}.
-\end{aligned}\tag{8}
+\end{aligned}\quad\text{(8)}
 ```
 
 Starting at step 39, let successive primes denote steps 40, 41 and 42. Combining (8) with the square of the second bound in (7) eliminates the possibly tiny $`r`$ and gives
