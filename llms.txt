@@ -1,0 +1,15 @@
+# Sequential Bell Memory
+
+How much does one classical trit change the resolution of sequential Bell tests on a fixed maximally entangled pair?
+
+- README.md gives the comparison, a finite guarantee and reproduction commands.
+- science/model.md defines the instruments, allowed records, common Alice choice and weakest unconditional CHSH excess. Only the agreed carrier persists. Each Bob has a fresh independent uniform input.
+- science/qubit-only.md proves the double-exponential law. Use the arbitrary instrument bound, area, rotating axis and fixed-direction growth in order. The closing construction uses the Brown and Colbeck measurement family.
+- science/trit.md gives the six-dimensional instrument, control probabilities, full accounting identity, uniform lower bound and one- and two-observer examples.
+- science/causal-bound.md derives the inherited weighted ceiling for arbitrary forward memory.
+- science/interpretation.md compares the achievable chain lengths at a fixed positive resolution and separates them from sample complexity.
+- references/related-work.md and references/references.bib identify the inherited results and scope of the comparison.
+- learning/milestones.md maps thirty questions. learning/bridge.md connects Preskill's chapters on states, channels and CHSH to the project.
+- verification/README.md describes the tests and tolerances. Install verification/requirements.txt and run python verification/check.py from the project root.
+
+For the physical story start with the two short runs in science/trit.md. For the theorems begin with science/model.md. For study use the milestones and the corresponding anchor sections. The asymptotic separation does not specify finite optimal strategies, a minimal classical alphabet or an experimental trial count.
